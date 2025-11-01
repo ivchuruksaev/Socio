@@ -909,7 +909,7 @@ def sidebar_controls(df: pd.DataFrame):
     
     # НОВОЕ: Диапазон меритов вместо минимума
     st.sidebar.markdown("### 💎 Мериты на связь")
-    max_merits_possible = 200
+    max_merits_possible = 1000
     
     merit_range = st.sidebar.slider(
         "Диапазон меритов",
